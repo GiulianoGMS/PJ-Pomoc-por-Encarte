@@ -124,6 +124,8 @@ BEGIN
   
     END LOOP; -- Loop Item_Loja
     
+   DELETE FROM MFL_REGRAPRODUTOPDV Z WHERE Z.SEQREGRA = psSequencial AND NVL(Z.PRECOINCENTIVOEMB,0) = 0;
+    
     ---////////// Loop LOJA
    ---////////// Insere as lojas ///////////
    
